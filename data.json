@@ -1,0 +1,32 @@
+{
+  "words": [
+    {"word_id": 1, "word_name": "apple", "explains": "苹果", "pronounce_us": "ˈæpl", "created_at": "2025-12-29T17:00:00Z", "updated_at": "2025-12-29T17:00:00Z"},
+    {"word_id": 2, "word_name": "banana", "explains": "香蕉", "pronounce_us": "bəˈnɑːnə", "created_at": "2025-12-29T17:00:00Z", "updated_at": "2025-12-29T17:00:00Z"},
+    {"word_id": 3, "word_name": "cherry", "explains": "樱桃", "pronounce_us": "ˈtʃeri", "created_at": "2025-12-29T17:00:00Z", "updated_at": "2025-12-29T17:00:00Z"},
+    {"word_id": 4, "word_name": "date", "explains": "枣", "pronounce_us": "deɪt", "created_at": "2025-12-29T17:00:00Z", "updated_at": "2025-12-29T17:00:00Z"},
+    {"word_id": 5, "word_name": "elderberry", "explains": "接骨木浆果", "pronounce_us": "ˈeldərberi", "created_at": "2025-12-29T17:00:00Z", "updated_at": "2025-12-29T17:00:00Z"},
+    {"word_id": 6, "word_name": "fig", "explains": "无花果", "pronounce_us": "fɪɡ", "created_at": "2025-12-29T17:00:00Z", "updated_at": "2025-12-29T17:00:00Z"},
+    {"word_id": 7, "word_name": "grape", "explains": "葡萄", "pronounce_us": "ɡreɪp", "created_at": "2025-12-29T17:00:00Z", "updated_at": "2025-12-29T17:00:00Z"},
+    {"word_id": 8, "word_name": "honeydew", "explains": "哈密瓜", "pronounce_us": "ˈhʌniduː", "created_at": "2025-12-29T17:00:00Z", "updated_at": "2025-12-29T17:00:00Z"},
+    {"word_id": 9, "word_name": "ice", "explains": "冰", "pronounce_us": "aɪs", "created_at": "2025-12-29T17:00:00Z", "updated_at": "2025-12-29T17:00:00Z"},
+    {"word_id": 10, "word_name": "jackfruit", "explains": "菠萝蜜", "pronounce_us": "ˈdʒækfruːt", "created_at": "2025-12-29T17:00:00Z", "updated_at": "2025-12-29T17:00:00Z"}
+  ],
+  "word_resite_records": [
+    {"id": 1, "user_id": 1, "word_id": 1, "next_review_time": "2025-12-28T17:48:57Z", "review_count": 1, "created_at": "2025-12-29T17:00:00Z", "updated_at": "2025-12-29T17:00:00Z"},
+    {"id": 2, "user_id": 1, "word_id": 2, "next_review_time": "2025-12-29T05:48:57Z", "review_count": 1, "created_at": "2025-12-29T17:00:00Z", "updated_at": "2025-12-29T17:00:00Z"},
+    {"id": 3, "user_id": 1, "word_id": 3, "next_review_time": "2025-12-29T11:48:57Z", "review_count": 1, "created_at": "2025-12-29T17:00:00Z", "updated_at": "2025-12-29T17:00:00Z"},
+    {"id": 4, "user_id": 1, "word_id": 4, "next_review_time": "2025-12-29T14:48:57Z", "review_count": 1, "created_at": "2025-12-29T17:00:00Z", "updated_at": "2025-12-29T17:00:00Z"}
+  ],
+  "answer_list": [
+    {"answer_id": 1, "user_id": 1, "order_id": 1, "word_name": "apple", "description": "苹果", "created_at": "2025-12-29T17:00:00Z", "updated_at": "2025-12-29T17:00:00Z"},
+    {"answer_id": 2, "user_id": 1, "order_id": 2, "word_name": "banana", "description": "香蕉", "created_at": "2025-12-29T17:00:00Z", "updated_at": "2025-12-29T17:00:00Z"},
+    {"answer_id": 3, "user_id": 1, "order_id": 3, "word_name": "cherry", "description": "樱桃", "created_at": "2025-12-29T17:00:00Z", "updated_at": "2025-12-29T17:00:00Z"},
+    {"answer_id": 4, "user_id": 1, "order_id": 4, "word_name": "date", "description": "枣", "created_at": "2025-12-29T17:00:00Z", "updated_at": "2025-12-29T17:00:00Z"},
+    {"answer_id": 5, "user_id": 1, "order_id": 5, "word_name": "elderberry", "description": "接骨木浆果", "created_at": "2025-12-29T17:00:00Z", "updated_at": "2025-12-29T17:00:00Z"},
+    {"answer_id": 6, "user_id": 1, "order_id": 6, "word_name": "fig", "description": "无花果", "created_at": "2025-12-29T17:00:00Z", "updated_at": "2025-12-29T17:00:00Z"},
+    {"answer_id": 7, "user_id": 1, "order_id": 7, "word_name": "grape", "description": "葡萄", "created_at": "2025-12-29T17:00:00Z", "updated_at": "2025-12-29T17:00:00Z"},
+    {"answer_id": 8, "user_id": 1, "order_id": 8, "word_name": "honeydew", "description": "哈密瓜", "created_at": "2025-12-29T17:00:00Z", "updated_at": "2025-12-29T17:00:00Z"},
+    {"answer_id": 9, "user_id": 1, "order_id": 9, "word_name": "ice", "description": "冰", "created_at": "2025-12-29T17:00:00Z", "updated_at": "2025-12-29T17:00:00Z"},
+    {"answer_id": 10, "user_id": 1, "order_id": 10, "word_name": "jackfruit", "description": "菠萝蜜", "created_at": "2025-12-29T17:00:00Z", "updated_at": "2025-12-29T17:00:00Z"}
+  ]
+}
